@@ -1,0 +1,26 @@
+body{
+    background-color: slategray;
+}
+h1{
+    /*color:white;*/
+    color:transparent;
+    background-image:url('flower1.webp');
+    font-size:150px;
+    font-family:impact;
+    background-clip:text;
+}
+#box{
+    width:800px;
+    height:300px;
+    padding:30px;
+    color:black;
+    text-align:justify;
+    border:20px dotted black;
+    background-color:white;
+    /*background-clip:content-box;*/
+   /* background-clip:padding-box;*/
+   background-clip:border-box;
+}
+p{
+    margin:0;
+}
